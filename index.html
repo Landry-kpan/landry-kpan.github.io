@@ -1,261 +1,214 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>KPAN GOUANOU LANDRY | Développeur Web Full Stack</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghislain | Étudiant en statistique - ENSEA Abidjan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <!-- ================= ACCUEIL ================= -->
+  <!-- Fond animé : bulles flottantes -->
+  <div class="blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
 
-    <header id="accueil">
+  <!-- Symboles statistiques qui flottent -->
+  <div class="symbols" aria-hidden="true">
+    <span style="--x:8%;  --d:14s; --s:2.2rem;">σ</span>
+    <span style="--x:22%; --d:18s; --s:1.6rem;">μ</span>
+    <span style="--x:38%; --d:16s; --s:2.6rem;">Σ</span>
+    <span style="--x:55%; --d:20s; --s:1.8rem;">x̄</span>
+    <span style="--x:70%; --d:15s; --s:2.4rem;">∫</span>
+    <span style="--x:85%; --d:19s; --s:1.7rem;">π</span>
+    <span style="--x:93%; --d:17s; --s:2rem;">%</span>
+  </div>
 
-        <h1>KPAN GOUANOU LANDRY</h1>
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#accueil" class="logo">Ghislain<span>.</span></a>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#outil">Calculateur</a>
+      <a href="#contact" class="btn-nav">Contact</a>
+    </nav>
+  </header>
 
-        <h2>Développeur Web Full Stack</h2>
+  <!-- Accueil -->
+  <section id="accueil" class="hero">
+    <div class="hero-text reveal">
+      <p class="tag">👋 Bonjour, je suis</p>
+      <h1>Ghislain</h1>
+      <h2>Étudiant en <span class="grad">2<sup>e</sup> année de statistique</span><br>à l'ENSEA d'Abidjan</h2>
+      <p class="lead">Je transforme les données en décisions : enquêtes, analyse statistique et outils numériques.</p>
+      <div class="cta">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </div>
 
-        <p>
-            Passionné par le développement web, les technologies numériques
-            et la création de solutions concrètes.
-        </p>
+    <div class="hero-visual reveal">
+      <div class="avatar float">
+        <img src="photo.jpg" alt="Photo de Ghislain">
+      </div>
+      <div class="chip chip1 float-slow">📊 Analyse de données</div>
+      <div class="chip chip2 float">📋 Enquêtes terrain</div>
+      <div class="chip chip3 float-slow">💻 Développement web</div>
+    </div>
+  </section>
 
-        <a href="#projets">
-            Voir mes projets
-        </a>
+  <!-- À propos -->
+  <section id="apropos" class="section">
+    <h3 class="section-title reveal">À propos</h3>
+    <div class="card about reveal">
+      <p>Étudiant en <strong>2<sup>e</sup> année à l'ENSEA</strong> (École Nationale Supérieure de Statistique et d'Économie Appliquée) d'Abidjan, je me forme à la statistique, aux probabilités et à l'économie.</p>
+      <p>J'aime surtout le côté concret : concevoir une enquête, collecter des données fiables sur le terrain, puis les analyser pour répondre à de vraies questions. Je développe aussi des <strong>applications web</strong> avec Python et Django : gestion de stock, banque de CV, site immobilier.</p>
+      <div class="stats">
+        <div><strong class="count" data-target="2">0</strong><span>années à l'ENSEA</span></div>
+        <div><strong class="count" data-target="7">0</strong><span>projets présentés</span></div>
+        <div><strong class="count" data-target="6">0</strong><span>outils maîtrisés</span></div>
+      </div>
+    </div>
+  </section>
 
-    </header>
-
-
-    <!-- ================= À PROPOS ================= -->
-
-    <section id="apropos">
-
-        <h2>À propos de moi</h2>
-
-        <img
-            src="images/IMG-20260813-WA0010(1).jpg"
-            alt="Photo de Landry"
-        >
-
-        <p>
-            Titulaire d'une Licence en Informatique et actuellement étudiant
-            en Analyse Statistique à l'ENSEA d'Abidjan, je suis passionné par
-            le développement web et animé par une forte ambition professionnelle.
-        </p>
-
-    </section>
-
-
-    <!-- ================= COMPÉTENCES ================= -->
-
-    <section id="competences">
-
-        <h2>Mes compétences</h2>
-
+  <!-- Compétences -->
+  <section id="competences" class="section">
+    <h3 class="section-title reveal">Compétences</h3>
+    <div class="grid">
+      <div class="card skill reveal">
+        <div class="icon">📈</div>
+        <h4>Statistique &amp; économie</h4>
         <ul>
-            <li>HTML5 / CSS3</li>
-            <li>JavaScript</li>
-            <li>Python / Django</li>
-            <li>API REST</li>
-            <li>SQL</li>
-            <li>Git / GitHub</li>
+          <li>Probabilités et inférence</li>
+          <li>Statistique descriptive</li>
+          <li>Macro et microéconomie</li>
         </ul>
-
-    </section>
-
-
-    <!-- ================= PROJETS ================= -->
-
-    <section id="projets">
-
-        <h2>Mes projets</h2>
-
-
-        <!-- ================= BANQUE CV ================= -->
-
-        <div class="projet">
-
-            <h3>Banque CV</h3>
-
-            <p>
-                Application web développée avec Django permettant
-                la gestion et la consultation de CV.
-            </p>
-
-            <p>
-                <strong>Technologies :</strong>
-                Python, Django, HTML, CSS, SQLite
-            </p>
-
-            <a
-                href="https://github.com/ghis-k/banque_cv"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Voir le projet sur GitHub
-            </a>
-           <a
-               href="https://ghis-k.github.io/banque_cv/"
-               target="_blank"
-               rel="noopener noreferrer">
-               🚀 Voir l'application
-           </a>
-        </div>
-
-
-        <!-- ================= GESTION DE STOCK ================= -->
-
-        <div class="projet">
-
-            <h3>Application de gestion de stock</h3>
-
-            <p>
-                Application web destinée à faciliter la gestion,
-                le suivi et l'organisation des stocks.
-            </p>
-
-            <p>
-                <strong>Technologies :</strong>
-                Python, Django, HTML, CSS, SQL
-            </p>
-
-            <a
-                href="https://github.com/Landry-kpan"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Voir mes projets sur GitHub
-            </a>
-
-        </div>
-
-
-        <!-- ================= AGENCE IMMO ================= -->
-
-        <div class="projet">
-
-            <h3>AgenceImmo</h3>
-
-            <p>
-                Projet web consacré au domaine immobilier,
-                permettant de présenter et de gérer des biens immobiliers.
-            </p>
-
-            <p>
-                <strong>Projet :</strong>
-                AgenceImmo
-            </p>
-
-            <a
-                href="https://github.com/ghis-k/AgenceImmo"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Voir AgenceImmo sur GitHub
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FORMATION ================= -->
-
-    <section id="formation">
-
-        <h2>Formation</h2>
-
-        <div class="formation-item">
-
-            <h3>ENSEA d'Abidjan</h3>
-
-            <p>
-                Analyse Statistique — 2e année
-            </p>
-
-        </div>
-
-
-        <div class="formation-item">
-
-            <h3>Université Nangui Abrogoua</h3>
-
-            <p>
-                Licence en Informatique — 2025
-            </p>
-
-        </div>
-
-
-        <div class="formation-item">
-
-            <h3>Baccalauréat Série C</h3>
-
-            <p>
-                2020
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section id="contact">
-
-        <h2>Contact</h2>
-
-        <p>
-            <strong>Email :</strong>
-
-            <a href="mailto:kpanghislain2@gmail.com">
-                kpanghislain2@gmail.com
-            </a>
-        </p>
-
-        <p>
-            <strong>Téléphone :</strong>
-
-            +225 07 13 62 10 78
-        </p>
-
-        <p>
-            <strong>GitHub :</strong>
-
-            <a
-                href="https://github.com/Landry-kpan"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                github.com/Landry-kpan
-            </a>
-        </p>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <p>
-            © 2026 KPAN GOUANOU LANDRY — Portfolio
-        </p>
-
-    </footer>
-
-
-    <!-- ================= JAVASCRIPT ================= -->
-
-    <script src="script.js"></script>
-
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">🗂️</div>
+        <h4>Collecte de données</h4>
+        <ul>
+          <li>CSPro</li>
+          <li>KoboToolbox (XLSForm)</li>
+          <li>Survey Solutions</li>
+        </ul>
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">🧮</div>
+        <h4>Outils d'analyse</h4>
+        <ul>
+          <li>Excel avancé</li>
+          <li>VBA (automatisation)</li>
+          <li>Tableaux de bord</li>
+        </ul>
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">🌐</div>
+        <h4>En apprentissage</h4>
+        <div class="bar"><span>HTML</span><i style="--w:55%"></i></div>
+        <div class="bar"><span>CSS</span><i style="--w:45%"></i></div>
+        <div class="bar"><span>JavaScript</span><i style="--w:25%"></i></div>
+        <div class="bar"><span>Python / Django</span><i style="--w:50%"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projets" class="section">
+    <h3 class="section-title reveal">Projets</h3>
+    <div class="grid">
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#ff8a00; --c2:#ffb347;">🧺</div>
+        <h4>Optimisation du panier vivrier local</h4>
+        <p>Projet académique ENSEA : étude des prix des produits vivriers locaux et recherche du panier le moins coûteux.</p>
+        <div class="tags"><span>Excel</span><span>VBA</span><span>Optimisation</span></div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#00a86b; --c2:#4cd39b;">📍</div>
+        <h4>Applications de collecte GPS</h4>
+        <p>Conception d'applications de collecte de données avec relevé de coordonnées GPS, construites de A à Z.</p>
+        <div class="tags"><span>CSPro</span><span>GPS</span><span>Enquête</span></div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#3b82f6; --c2:#7cb4ff;">📝</div>
+        <h4>Formulaires d'enquête</h4>
+        <p>Construction de questionnaires numériques et correction des erreurs de compilation pour des enquêtes terrain.</p>
+        <div class="tags"><span>KoboToolbox</span><span>XLSForm</span><span>Survey Solutions</span></div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#a855f7; --c2:#d19bff;">🎬</div>
+        <h4>« La moyenne peut te mentir »</h4>
+        <p>Vidéo de vulgarisation : expliquer simplement pourquoi la moyenne seule peut tromper.</p>
+        <div class="tags"><span>Vulgarisation</span><span>Vidéo</span><span>Statistique</span></div>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#0f766e; --c2:#34d399;">📦</div>
+        <h4>Stock Manager</h4>
+        <p>Application web de gestion de stock : produits, catégories, ajout, modification et suppression.</p>
+        <div class="tags"><span>Python</span><span>Django</span><span>Bootstrap</span><span>SQLite</span></div>
+        <a class="project-link" href="https://github.com/Landry-kpan/stock-manager" target="_blank" rel="noopener">Voir le code sur GitHub →</a>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#f43f5e; --c2:#fb923c;">📄</div>
+        <h4>Banque CV</h4>
+        <p>Application web Django pour gérer et consulter des CV.</p>
+        <div class="tags"><span>Python</span><span>Django</span><span>HTML/CSS</span><span>SQLite</span></div>
+        <a class="project-link" href="https://github.com/ghis-k/banque_cv" target="_blank" rel="noopener">Voir le code sur GitHub →</a>
+        <a class="project-link" href="https://ghis-k.github.io/banque_cv/" target="_blank" rel="noopener">Voir l'application →</a>
+      </article>
+      <article class="card project reveal">
+        <div class="project-top" style="--c1:#6366f1; --c2:#a5b4fc;">🏠</div>
+        <h4>AgenceImmo</h4>
+        <p>Site web immobilier pour présenter et gérer des biens.</p>
+        <div class="tags"><span>Web</span><span>Immobilier</span></div>
+        <a class="project-link" href="https://github.com/ghis-k/AgenceImmo" target="_blank" rel="noopener">Voir le code sur GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Mini outil -->
+  <section id="outil" class="section">
+    <h3 class="section-title reveal">Mini-calculateur statistique</h3>
+    <div class="card tool reveal">
+      <p>Entre des nombres séparés par des virgules ou des espaces :</p>
+      <div class="tool-row">
+        <input id="nombres" type="text" placeholder="ex : 12, 15, 9, 20, 15">
+        <button id="calculer" class="btn btn-primary">Calculer</button>
+      </div>
+      <div class="results">
+        <div><span>Effectif</span><strong id="r-n">-</strong></div>
+        <div><span>Moyenne</span><strong id="r-moy">-</strong></div>
+        <div><span>Médiane</span><strong id="r-med">-</strong></div>
+        <div><span>Écart-type</span><strong id="r-et">-</strong></div>
+        <div><span>Min</span><strong id="r-min">-</strong></div>
+        <div><span>Max</span><strong id="r-max">-</strong></div>
+      </div>
+      <p id="erreur" class="erreur"></p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h3 class="section-title reveal">Contact</h3>
+    <div class="card contact reveal">
+      <p>Un stage, une collaboration ou une question sur la statistique ? Écris-moi !</p>
+      <div class="cta">
+        <a href="mailto:kpanghislain2@gmail.com" class="btn btn-primary">✉️ M'écrire</a>
+        <a href="https://github.com/Landry-kpan" target="_blank" rel="noopener" class="btn btn-ghost">💻 GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="annee"></span> Ghislain · Abidjan, Côte d'Ivoire · <a href="mailto:kpanghislain2@gmail.com">kpanghislain2@gmail.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
